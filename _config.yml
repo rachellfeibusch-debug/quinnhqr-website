@@ -1,0 +1,10 @@
+# GitHub Pages settings.
+# The site is plain static HTML; Jekyll only copies files.
+# These notes and working files stay in the repository but are not published on the website.
+exclude:
+  - content/
+  - files/
+  - CLAUDE.md
+  - SWITCHOVER.md
+  - README.md
+  - .gitignore
