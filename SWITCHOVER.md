@@ -1,7 +1,7 @@
 # Domain switch-over checklist (www.quinnhqr.com)
 
 Do these steps only when Rachel says the domain is being switched over.
-Until then the site is tested at `https://YOUR-GITHUB-USERNAME.github.io/quinnhqr-website/`.
+Until then the site is tested at `https://rachellfeibusch-debug.github.io/quinnhqr-website/`.
 
 ## In the repository
 1. **404 page links.** `404.html` uses root-relative links that start with `/quinnhqr-website/`, because GitHub Pages shows the 404 page at whatever address was mistyped.
@@ -14,7 +14,7 @@ Until then the site is tested at `https://YOUR-GITHUB-USERNAME.github.io/quinnhq
 Change **only** these records:
 - **A records** for `@` (the bare domain) pointing to GitHub Pages:
   `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
-- **CNAME record** for `www` pointing to `YOUR-GITHUB-USERNAME.github.io`
+- **CNAME record** for `www` pointing to `rachellfeibusch-debug.github.io`
 
 **Never touch the MX records** or any other email records (such as TXT/SPF, DKIM or autodiscover). Kevin's email runs on this domain.
 
