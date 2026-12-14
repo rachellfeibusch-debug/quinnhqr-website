@@ -14,7 +14,7 @@ The residential projects must not be identifiable by address.
 
 ## 2. Reference websites for style (loose reference only)
 
-Kevin likes the general feel of these consultancy websites. Use them as loose inspiration for the tone, layout and how photography is used. **Do not copy** their text, images, logos, colours or exact layouts. Quinn HQR keeps its own brand (navy #0C3B66 and sage #9CAF96).
+Kevin likes the general feel of these consultancy websites. Use them as loose inspiration for the tone, layout and how photography is used. **Do not copy** their text, images, logos, colours or exact layouts. Quinn HQR keeps its own brand (Midnight #101C2E and Champagne #CDBB97, Option C, approved December 2026; see CLAUDE.md).
 
 - BTP Group: https://www.btpgroup.com
 - Corrigan Gore: https://corrigangore.com (Kevin wrote this as www.corigangore.com, which is a typo)

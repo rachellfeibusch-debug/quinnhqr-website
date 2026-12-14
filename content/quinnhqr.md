@@ -36,7 +36,7 @@ Quinn HQR Ltd is regulated by RICS.
 - Official logo: images/accreditation/regulated-by-rics.jpg. Alt text: "Regulated by RICS".
 - Show the logo in the footer of every page and on the About page. Footer line: "Quinn HQR Ltd is regulated by RICS."
 - Mention "Regulated by RICS" near the home page introduction.
-- Use the logo exactly as supplied: no recolouring, cropping, stretching or effects, with clear space around it. On the navy footer, place it on a white panel with padding, at least 150 px wide.
+- Use the logo exactly as supplied: no recolouring, cropping, stretching or effects, with clear space around it. In the Midnight footer, use the official white version (images/accreditation/regulated-by-rics-white.png) directly on the Midnight background, at least 150 px wide.
 
 ---
 
@@ -135,7 +135,7 @@ Where required, Quinn HQR can also undertake the following roles:
 ### Our projects
 A selection of high-quality residential refurbishments, country houses and luxury hotels.
 
-Photo gallery, grouped by project. Captions and filenames are in brand/photo-captions.csv. Captions are the same for every photo in a group, so show each caption once as the group heading, and keep it in each photo's alt text and in the lightbox.
+One slider gallery below the introduction, containing all the project photos in the order of brand/photo-captions.csv. Each slide shows the photo with its caption underneath (from the CSV); the alt text is the caption. No photo count.
 
 Groups, in this order:
 1. High-quality residential refurbishment, London W1
@@ -147,9 +147,8 @@ Groups, in this order:
 ### Clients
 Our clients include:
 - Private residential developers and owners
-- Arab Investments Ltd
-- Lexham International Ltd
-- Westbourne Properties
+
+Further details may be available subject to client approval.
 
 ---
 
@@ -177,6 +176,7 @@ If you are interested in joining Quinn HQR, please contact office@quinnhqr.com.
 
 ### Contact us
 Telephone: +44 (0)7885 967431
+Email: office@quinnhqr.com
 Email: kevin@quinnhqr.com
 Email: colette@quinnhqr.com
 
@@ -191,6 +191,7 @@ Quinn HQR Ltd
 The Granary, Hones Yard
 1 Waverley Lane, Farnham
 Surrey GU9 8BB
+Photo: images/office/farnham-office-the-granary.jpg (alt text: "Quinn HQR Farnham office, The Granary, Farnham")
 
 Each address links to Google Maps in a new tab (a plain link, not an embedded map).
 
